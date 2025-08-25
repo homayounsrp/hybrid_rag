@@ -35,11 +35,6 @@ PINECONE_HOST=your_pinecone_host
 OPENAI_API_KEY=your_openai_key
 ```
 
-4. Run the main notebook:
-```bash
-poetry run jupyter notebook main.ipynb
-```
-
 ## Project Structure
 - `Config/` - Configuration files for Neo4j, Pinecone, and LLM
 - `Data/` - Sample JSON data files
